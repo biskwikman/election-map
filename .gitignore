@@ -3,6 +3,8 @@
 # Spatial and election data
 data/
 
+# cache
+__pycache__/
 # dependencies
 .python-version
 /node_modules
